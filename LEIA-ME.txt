@@ -1,0 +1,25 @@
+LUZMEL INTERIORES — SITE
+
+Arquivos:
+- index.html: estrutura e conteúdo
+- style.css: identidade visual e layout responsivo
+- script.js: menu mobile, ano automático e formulário que prepara mensagem para WhatsApp
+- assets/: imagens recortadas do material enviado
+
+COMO VISUALIZAR
+1. Extraia a pasta do ZIP.
+2. Abra index.html no navegador.
+3. Para editar, abra a pasta no VS Code e altere os arquivos.
+
+CONFIGURAR O WHATSAPP
+No arquivo script.js, encontre:
+const WHATSAPP_NUMBER = "";
+Coloque o número oficial com código do país e DDD, apenas números.
+Exemplo de formato: 5537999999999
+Não publique o site com o exemplo: use o número real autorizado pela empresa.
+
+OBSERVAÇÕES
+- O conteúdo foi reescrito para funcionar como site institucional, com foco nas dúvidas e decisões de potenciais clientes; não é uma transcrição das artes.
+- O material enviado informa que a empresa atua com projetos de interiores, layout, móveis, imagens 3D, especificação de materiais e indicação de pontos elétricos/hidráulicos. O site deixa claro que cálculos, dimensionamentos, projetos executivos e execução de instalações devem ser tratados por profissionais habilitados.
+- Não foram inventados telefone, endereço, depoimentos, preços ou redes sociais.
+- As imagens incluídas foram recortadas do material fornecido para retirar a interface do Instagram. Substitua-as por fotografias originais em alta resolução quando disponíveis.
